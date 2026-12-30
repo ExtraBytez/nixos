@@ -69,7 +69,7 @@ in
       ];
       home.username = username;
       home.homeDirectory = "/home/${username}";
-      home.stateVersion = "25.11";
+      home.stateVersion = "27.05";
     };
 
   # Global Nix settings
